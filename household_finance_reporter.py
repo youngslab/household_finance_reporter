@@ -2,9 +2,6 @@ import pandas as pd
 import argparse
 import os
 from openpyxl import load_workbook
-from finance import filter_date
-
-import pandas as pd
 
 # 타입: [지출|이체|수입]
 #  - 지출:
